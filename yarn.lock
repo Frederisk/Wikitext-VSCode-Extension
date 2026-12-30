@@ -5251,10 +5251,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-forge@npm:1.4.4":
-  version: 1.4.4
-  resolution: "node-forge@npm:1.4.4"
-  checksum: 10c0/91916e521451b6d4b469213a8f17900d42cb13d49063a8401b6cf5456a4aec973917d8f41ee84edcf55b8f7f0ad77ba1852c01e3de59e023a2e1318f3973531f
+"node-forge@npm:1.5.0":
+  version: 1.5.0
+  resolution: "node-forge@npm:1.5.0"
+  checksum: 10c0/bdde87875077b7c970de1c460446a2b0658818ee6e8da98de1dc249c6ee897eb5c9784918e2e506e629765976bfd526f541a90fdd571adcd9998d6a91473285d
   languageName: node
   linkType: hard
 
@@ -7717,7 +7717,7 @@ __metadata:
     mwbot: "npm:^2.0.0"
     net: "npm:^1.0.2"
     node-fetch: "npm:^2.6.5"
-    node-forge: "npm:1.4.4"
+    node-forge: "npm:1.5.0"
     os-browserify: "npm:^0.3.0"
     path-browserify: "npm:^1.0.1"
     process: "npm:^0.11.10"
